@@ -1,0 +1,5 @@
+{
+  "notifyFrom": ["no-reply@form.example"],
+  "docsRepo": "../estimates",
+  "docsDirs": ["clients", "contracts"]
+}

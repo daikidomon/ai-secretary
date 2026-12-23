@@ -1,0 +1,12 @@
+# 顧客とのやり取りを含むフォルダなので、公開してよいファイルだけを列挙する
+/*
+!/.gitignore
+!/README.md
+!/SECRETARY.md
+!/sec.mjs
+!/archive.mjs
+!/export-docs.mjs
+!/setup-automations.sh
+!/config.json
+!/package.json
+!/examples/

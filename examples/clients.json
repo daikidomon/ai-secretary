@@ -1,0 +1,4 @@
+[
+  { "name": "サンプル商事", "alias": ["サンプル", "山田"], "mail": ["sample.example"], "dirs": ["sample"] },
+  { "name": "見本工業", "alias": [], "mail": ["tanaka@mail.example"], "isolate": "NDA 目的外使用の禁止" }
+]
